@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="activity_levels">
+        <item>운동 안함 (활동계수 1.2)</item>
+        <item>가벼운 운동 주1~3회 (1.375)</item>
+        <item>보통 운동 주3~5회 (1.55)</item>
+        <item>강한 운동 주6~7회 (1.725)</item>
+        <item>매우 강한 운동/육체노동 (1.9)</item>
+    </string-array>
+</resources>
